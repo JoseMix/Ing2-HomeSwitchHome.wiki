@@ -4,6 +4,6 @@
 
 
 # Integrantes:
-* José Miguel Silva
+* JoseMi Silva
 * Evangelina Wright
 * Daniela Luz Delgado
