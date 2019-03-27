@@ -2,8 +2,8 @@
 
 ## Entregas:
 ### Primera Entrega:
-* [Primera Entrevista](https://drive.google.com/file/d/1SoMRM1aeKO7UG7U5ZbJTPLD-QEj7CtiR/view?usp=sharing)
-* Segunda Entrevista
+* [Primera Entrevista](https://drive.google.com/open?id=1vyAP3Ci9djcfF0yBDbbhu4ypUU0c1-YM)
+* [Segunda Entrevista](https://drive.google.com/open?id=1qxSO9ktBkz7RDKAFUt-qv0lUIG_dLcKM)
 * SRS
 * Épicas
 
