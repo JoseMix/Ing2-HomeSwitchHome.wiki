@@ -2,7 +2,7 @@
 
 ## Entregas:
 ### Primera Entrega:
-* [Primera Entrevista](https://drive.google.com/open?id=1vyAP3Ci9djcfF0yBDbbhu4ypUU0c1-YM) - [V2.0](https://drive.google.com/open?id=16m92ucCJ81rsCNehbuZU7LNb3kIWH4nt)
+* Primera Entrevista [V1.0](https://drive.google.com/open?id=1vyAP3Ci9djcfF0yBDbbhu4ypUU0c1-YM) - [V2.0](https://drive.google.com/open?id=16m92ucCJ81rsCNehbuZU7LNb3kIWH4nt)
 * [Segunda Entrevista](https://drive.google.com/open?id=1qxSO9ktBkz7RDKAFUt-qv0lUIG_dLcKM)
 * [SRS](https://drive.google.com/open?id=1fSwBV0WdzJibaQcpnB061UGj8QaGemAz)
 * Épicas
