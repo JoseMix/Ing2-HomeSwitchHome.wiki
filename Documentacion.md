@@ -8,6 +8,7 @@
 ### Segunda Entrega:
 * DER [V1.0](https://drive.google.com/open?id=1aTprcl_vlLMs1PtwOGcca1YDuwSQeh6t) 
 * PGP [V1.0]
+* Épicas y HU
 
 
 
