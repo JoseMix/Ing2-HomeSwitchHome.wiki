@@ -7,7 +7,7 @@
 * SRS [v1.0](https://drive.google.com/open?id=1fSwBV0WdzJibaQcpnB061UGj8QaGemAz) - [V2.0](https://drive.google.com/open?id=1A2oXE8x6XDxAyafV0ey_ND8ycO7inZp4)
 ### Segunda Entrega:
 * DER [V1.0](https://drive.google.com/open?id=1aTprcl_vlLMs1PtwOGcca1YDuwSQeh6t) 
-* PGP [V1.0]
+* PGP [V1.0] (https://drive.google.com/open?id=1zB1WgqVi6gYxPFsZ5Gr86hoBqvTnxrTQ)
 * Épicas y HU
 
 
