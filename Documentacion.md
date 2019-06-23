@@ -9,6 +9,7 @@
 * DER [V1.0](https://drive.google.com/open?id=1aTprcl_vlLMs1PtwOGcca1YDuwSQeh6t) 
 * PGP [V1.0](https://drive.google.com/open?id=1zB1WgqVi6gYxPFsZ5Gr86hoBqvTnxrTQ)
 * Épicas y HU
+* DTE (https://drive.google.com/open?id=19_12AMexBiejrCM4rScH2B_pe8OxrJ4-)
 
 
 
